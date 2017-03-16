@@ -81,7 +81,7 @@ _MAIN PAGE_
 
 _REGISTER PAGE_
 
-![](https://github.com/Sansowj24/ASE-assignment8/blob/master/documentation/ysregister.PNG)
+![](https://github.com/Sansowj24/ASE-assignment8/blob/master/documentation/ysrgister.PNG)
 
 _LOGIN PAGE_
 
