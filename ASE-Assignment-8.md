@@ -73,7 +73,7 @@ _HOME PAGE_
 
 ![](https://github.com/Sansowj24/ASE-assignment8/blob/master/documentation/whome.PNG)
 
-**SCREENSHOTS OF WEB IONIC APPLICATION**
+**SCREENSHOTS OF WEB IONIC APPLICATION WITH YSLOW EVALUATION**
 
 _MAIN PAGE_
 
